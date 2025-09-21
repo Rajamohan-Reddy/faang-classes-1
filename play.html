@@ -1,0 +1,63 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .frame {
+        height: 70vh;
+        width: 100vw;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid red;
+      }
+      .box {
+        height: 100px;
+        width: 100px;
+        background-color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div id="box" class="box"></div>
+    </div>
+    <button id="up">Move Up</button>
+    <button id="down">Move Down</button>
+    <button id="left">Move Left</button>
+    <button id="right">Move Right</button>
+    <button id="reset">Reset</button>
+    <script>
+      let box = document.getElementById("box");
+      let up = document.getElementById("up");
+      let down = document.getElementById("down");
+      let left = document.getElementById("left");
+      let right = document.getElementById("right");
+      let reset = document.getElementById("reset");
+
+      up.addEventListener("click", () => {
+        box.style.transform = "translateY(-200%)";
+        box.style.transition = "ease 2s";
+      });
+
+      down.addEventListener("click", () => {
+        box.style.transform = "translateY(200%)";
+      });
+
+      left.addEventListener("click", () => {
+        box.style.transform = "translateX(-600%)";
+      });
+
+      right.addEventListener("click", () => {
+        box.style.transform = "translateX(600%)";
+      });
+
+      reset.addEventListener("click", () => {
+        box.style.transform = "translate(0%, 0%)";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        height: 100vh;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card-container {
+        background-color: lightgray;
+        padding: 40px;
+        width: 300px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .item-container {
+        margin-bottom: 20px;
+      }
+
+      .label-item {
+        font-family: sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+      }
+
+      .text-item {
+        border-radius: 4px;
+        border: 1px solid grey;
+        height: 35px;
+        width: 250px;
+        outline: none;
+        padding-left: 10px;
+        font-family: sans-serif;
+      }
+
+      .gender-paragraph {
+        font-family: sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+      }
+
+      .btn-container {
+        padding: 10px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      .btn {
+        height: 36px;
+        width: 110px;
+        font-family: sans-serif;
+        color: #ffffff;
+        padding: 10px;
+        border-radius: 5px;
+        border-style: none;
+        background-color: dodgerblue;
+      }
+
+      .form-header {
+        font-size: 30px;
+        font-family: sans-serif;
+      }
+
+      option {
+        color: black;
+        font-family: sans-serif;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card-container">
+        <img
+          src="https://faangtechlab.com/frontend/faang/faang/logo.png"
+          alt="faang"
+        />
+        <h1 class="form-header">Registration Form</h1>
+        <form submit>
+          <div class="item-container">
+            <label for="firstName" class="label-item">First Name</label>
+            <br />
+            <input
+              type="text"
+              id="firstName"
+              class="text-item"
+              placeholder="Enter first name"
+            />
+          </div>
+          <div class="item-container">
+            <label for="lastName" class="label-item">Last Name</label>
+            <br />
+            <input
+              type="text"
+              id="lastName"
+              class="text-item"
+              placeholder="Enter last name"
+            />
+          </div>
+          <div class="item-container">
+            <p class="gender-paragraph">Gender</p>
+
+            <input type="radio" id="male" value="male" checked name="gender" />
+            <label class="label-item" for="male">Male</label>
+            <input type="radio" id="female" value="female" name="gender" />
+            <label class="label-item" for="female">Female</label>
+          </div>
+          <div>
+            <p class="gender-paragraph">Place</p>
+            <select class="text-item">
+              <option selected>None</option>
+              <option>Hyderabad</option>
+              <option>Bengaluru</option>
+              <option>Coimbatore</option>
+              <option>Chennai</option>
+              <option>Ahmadebad</option>
+              <option>Kolkata</option>
+              <option>Jaipur</option>
+              <option>Pune</option>
+              <option>Trivendrum</option>
+              <option>Jammu</option>
+            </select>
+          </div>
+          <div class="btn-container">
+            <button class="btn">Register</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script>
+      fetch(
+        "https://raw.githubusercontent.com/Rajamohan-Reddy/fashion-store-data/main/products.json"
+      )
+        .then((response) => response.json())
+        .then((data) => console.log(data));
+    </script>
+  </body>
+</html>

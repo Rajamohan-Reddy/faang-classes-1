@@ -1,0 +1,39 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .btn-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-size: cover;
+      }
+
+      button {
+        height: 60px;
+        width: 140px;
+        color: white;
+        border-style: none;
+        background-color: green;
+        font-size: 20px;
+        padding: 10px;
+        transition: transform 1s ease;
+      }
+
+      button:hover {
+        border-radius: 10px;
+        background-color: red;
+        transform: rotate(900deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="btn-container">
+      <button>Login</button>
+    </div>
+  </body>
+</html>

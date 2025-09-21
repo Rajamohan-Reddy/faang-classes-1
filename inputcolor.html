@@ -1,0 +1,21 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" placeholder="Enter color" id="inp" />
+    <button onclick="changeColor()">Click</button>
+    <p id="para">Jai Shri Ram</p>
+    <script>
+      let inputElement = document.getElementById("inp");
+      let paraElement = document.getElementById("para");
+      function changeColor() {
+        let inputValue = inputElement.value;
+        console.log(inputValue);
+        paraElement.style.color = inputValue;
+      }
+    </script>
+  </body>
+</html>

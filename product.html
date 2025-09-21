@@ -1,0 +1,91 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .circle {
+        position: absolute;
+        border: 2px solid red;
+        border-radius: 50%;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <button id="btn">Resolve</button>
+    <button id="btn1">Reject</button>
+    <script>
+      let btn = document.getElementById("btn");
+      let btn1 = document.getElementById("btn1");
+      let myPromise = new Promise((resolve, reject) => {
+        btn.addEventListener("click", () => {
+          resolve("resolved");
+        });
+        btn1.addEventListener("click", () => {
+          reject("rejected");
+        });
+      });
+
+      myPromise
+        .then((resolve) => console.log(resolve))
+        .catch((error) => console.log(error)); 
+
+    </script> -->
+    <script>
+      let circles = [];
+
+      function randomRadius(min, max) {
+        let radius = Math.floor(Math.random() * (max - min + 1)) + min;
+        return radius;
+      }
+
+      function isIntersect(circle1, circle2) {
+        let dx = circle1.x - circle2.x;
+        let dy = circle1.y - circle2.y;
+        let distance = Math.sqrt(dx ** 2 + dy ** 2);
+
+        return distance <= circle1.radius + circle2.radius;
+      }
+
+      document.body.addEventListener("click", (event) => {
+        if (circles.length === 2) {
+          circles.forEach((c) => c.el.remove());
+          circles = [];
+        }
+
+        let radius = randomRadius(10, 100);
+        let circle = document.createElement("div");
+        circle.style.height = radius * 2 + "px";
+        circle.style.width = radius * 2 + "px";
+        let cx = event.clientX - radius;
+        let cy = event.clientY - radius;
+
+        circle.style.top = cy + "px";
+        circle.style.left = cx + "px";
+        circle.classList.add("circle");
+
+        document.body.appendChild(circle);
+
+        circles.push({
+          el: circle,
+          x: event.clientX,
+          y: event.clientY,
+          radius,
+        });
+
+        if (circles.length == 2) {
+          let intersect = isIntersect(circles[0], circles[1]);
+          console.log("Intersect", intersect);
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.fashion-container {
+  min-height: 100vh;
+  background-size: cover;
+}
+
+.cloths-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 70%;
+  margin: auto;
+}
+
+.cloth-card {
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  margin-bottom: 40px;
+  width: 220px;
+}
+
+.cloth-description-container {
+  padding: 10px;
+  text-align: center;
+}
+
+.cloth-img {
+  height: 250px;
+  width: 220px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.cloth-heading {
+  color: black;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 20px;
+
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.cloth-para {
+  color: grey;
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 15px;
+
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.rate {
+  color: black;
+  font-family: "Roboto";
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.add-cart-btn {
+  height: 35px;
+  width: 110px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Roboto";
+  font-weight: 600;
+  background-color: black;
+  color: white;
+  margin-bottom: 0px;
+}
+
+.category-btns-container {
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  width: 70%;
+  margin-bottom: 50px;
+}
+
+.category-btn {
+  color: gray;
+  font-family: "Bree Serif";
+  font-size: 25px;
+  font-weight: bold;
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+
+.active {
+  border-bottom: 2px solid rgb(43, 110, 136);
+  color: black;
+}
+
+.fashion-header {
+  padding: 30px;
+  width: 70%;
+  margin: auto;
+}
+
+.main-heading {
+  color: black;
+  font-family: "Roboto";
+  font-size: 35px;
+  text-align: center;
+}
+
+.main-paragraph {
+  color: grey;
+  font-family: "Roboto";
+  font-size: 20px;
+}

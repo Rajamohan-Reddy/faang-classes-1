@@ -1,0 +1,101 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <table>
+        <tr>
+          <th>Item Cost</th>
+          <th>Item Count</th>
+          <th>Total</th>
+        </tr>
+        <tr>
+          <td><p id="itemCost">100</p></td>
+          <td style="display: flex">
+            <button id="decrementBtn">-</button>
+            <p id="itemCount">1</p>
+            <button id="incrementBtn">+</button>
+          </td>
+          <td><p id="totalCost">100</p></td>
+        </tr>
+        <tr>
+          <td><p id="itemCost1">200</p></td>
+          <td style="display: flex">
+            <button id="decrementBtn1">-</button>
+            <p id="itemCount1">1</p>
+            <button id="incrementBtn1">+</button>
+          </td>
+          <td><p id="totalCost1">200</p></td>
+        </tr>
+      </table>
+      <div>
+        <p id="gdEl">300</p>
+      </div>
+      <script>
+        let grandTotalEl = document.getElementById("gdEl");
+        let grandTotal = parseInt(grandTotalEl.innerText);
+        let itemCost = document.getElementById("itemCost");
+        let incrementBtn = document.getElementById("incrementBtn");
+        let decrementBtn = document.getElementById("decrementBtn");
+        let itemCount = document.getElementById("itemCount");
+        let totalCost = document.getElementById("totalCost");
+        incrementBtn.addEventListener("click", () => {
+          let count = parseInt(itemCount.innerText);
+          let cost = parseInt(itemCost.innerText);
+          count++;
+          itemCount.innerText = count;
+          totalCost.innerText = count * cost;
+          grandTotal += cost;
+          grandTotalEl.innerText = grandTotal;
+        });
+
+        decrementBtn.addEventListener("click", () => {
+          let count = parseInt(itemCount.innerText);
+          let cost = parseInt(itemCost.innerText);
+          console.log(typeof cost);
+          count--;
+          if (count >= 0) {
+            itemCount.innerText = count;
+            totalCost.innerText = count * cost;
+            grandTotal -= cost;
+            grandTotalEl.innerText = grandTotal;
+          } else {
+            alert("Item count cannot be negative");
+          }
+        });
+
+        let itemCost1 = document.getElementById("itemCost1");
+        let incrementBtn1 = document.getElementById("incrementBtn1");
+        let decrementBtn1 = document.getElementById("decrementBtn1");
+        let itemCount1 = document.getElementById("itemCount1");
+        let totalCost1 = document.getElementById("totalCost1");
+        incrementBtn1.addEventListener("click", () => {
+          let count = parseInt(itemCount1.innerText);
+          let cost = parseInt(itemCost1.innerText);
+          count++;
+          itemCount1.innerText = count;
+          totalCost1.innerText = count * cost;
+          grandTotal += cost;
+          grandTotalEl.innerText = grandTotal;
+        });
+
+        decrementBtn1.addEventListener("click", () => {
+          let count = parseInt(itemCount1.innerText);
+          let cost = parseInt(itemCost1.innerText);
+          count--;
+          if (count >= 0) {
+            itemCount1.innerText = count;
+            totalCost1.innerText = count * cost;
+            grandTotal -= cost;
+            grandTotalEl.innerText = grandTotal;
+          } else {
+            alert("Item count cannot be negative");
+          }
+        });
+      </script>
+    </div>
+  </body>
+</html>

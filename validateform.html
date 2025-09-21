@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #username_error,
+      #password_error {
+        color: red;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="" onsubmit="return validate()">
+      <label for="">username</label>
+      <input type="text" id="username" />
+      <p id="username_error"></p>
+      <label for="">password</label>
+      <input type="password" id="password" />
+      <p id="password_error"></p>
+      <input type="submit" value="login" />
+    </form>
+    <script>
+      function validate() {
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+        let username_error = document.getElementById("username_error");
+        let password_error = document.getElementById("password_error");
+        if (username.trim().length < 8) {
+          username_error.innerHTML = "username should be gaterthen 8 char";
+          username_error.style.display = "block";
+          return false;
+        } else {
+          username_error.style.display = "none";
+        }
+        if (password.trim().length < 8) {
+          password_error.innerHTML = "password should be grater than 8";
+          password_error.style.display = "block";
+          return false;
+        } else {
+          password_error.style.display = "none";
+        }
+        alert("login successfull");
+      }
+    </script>
+  </body>
+</html>

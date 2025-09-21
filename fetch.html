@@ -1,0 +1,38 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="image"></div>
+    <script>
+      let container = document.getElementById("image");
+      window.onload = function () {
+        fetch("https://official-joke-api.appspot.com/random_ten")
+          .then((response) => response.json())
+          .then((result) => displayResults(result));
+        console.log(result);
+      };
+
+      function displayResults(result) {
+        for (let val of result) {
+          let p = document.createElement("p");
+          p.innerText = "Punch Line : ";
+          let sp1 = document.createElement("span");
+          sp1.innerText = val.punchline;
+          p.appendChild(sp1);
+          let s = document.createElement("p");
+          s.innerText = "Set Up: ";
+          let sp2 = document.createElement("span");
+          sp2.innerText = val.setup;
+          s.appendChild(sp2);
+          container.appendChild(p);
+          container.appendChild(s);
+          let h = document.createElement("hr");
+          container.appendChild(h);
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,189 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        display: none;
+        background-color: grey;
+        height: 100vh;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .circle1 {
+        display: none;
+        height: 500px;
+        width: 500px;
+        border-radius: 50%;
+        border: 20px solid red;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        animation: blink5 3s infinite;
+      }
+
+      .circle2 {
+        display: none;
+        height: 400px;
+        width: 400px;
+        border-radius: 50%;
+        border: 20px solid blue;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        animation: blink4 3s infinite;
+      }
+
+      .circle3 {
+        display: none;
+        height: 300px;
+        width: 300px;
+        border-radius: 50%;
+        border: 20px solid black;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        animation: blink3 3s infinite;
+      }
+
+      .circle4 {
+        display: none;
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+        border: 20px solid green;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        animation: blink2 3s infinite;
+      }
+
+      .circle5 {
+        display: none;
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+        border: 20px solid white;
+        animation: blink1 3s infinite;
+        display: flex;
+      }
+
+      @keyframes blink1 {
+        0% {
+          transform: scale(1.1);
+        }
+        25% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 1;
+        }
+        75% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes blink2 {
+        0% {
+          opacity: 1;
+        }
+        25% {
+          transform: scale(1.1);
+        }
+        50% {
+          opacity: 1;
+        }
+        75% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes blink3 {
+        0% {
+          opacity: 1;
+        }
+        25% {
+          opacity: 1;
+        }
+        50% {
+          transform: scale(1.1);
+        }
+        75% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes blink4 {
+        0% {
+          opacity: 1;
+        }
+        25% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 1;
+        }
+        75% {
+          transform: scale(1.1);
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes blink5 {
+        0% {
+          opacity: 1;
+        }
+        25% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 1;
+        }
+        75% {
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1.1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="circle1">
+        <div class="circle2">
+          <div class="circle3">
+            <div class="circle4">
+              <div class="circle5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam est
+      quas, in explicabo illum eligendi, consequuntur aperiam rerum deleniti
+      ducimus molestiae tenetur minus officiis! Ex quae beatae placeat quidem
+      alias.
+    </div>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam est
+      quas, in explicabo illum eligendi, consequuntur aperiam rerum deleniti
+      ducimus molestiae tenetur minus officiis! Ex quae beatae placeat quidem
+      alias.
+    </div>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam est
+      quas, in explicabo illum eligendi, consequuntur aperiam rerum deleniti
+      ducimus molestiae tenetur minus officiis! Ex quae beatae placeat quidem
+      alias.
+    </div>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam est
+      quas, in explicabo illum eligendi, consequuntur aperiam rerum deleniti
+      ducimus molestiae tenetur minus officiis! Ex quae beatae placeat quidem
+      alias.
+    </div>
+    <div class="box">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam est
+      quas, in explicabo illum eligendi, consequuntur aperiam rerum deleniti
+      ducimus molestiae tenetur minus officiis! Ex quae beatae placeat quidem
+      alias.
+    </div>
+    <button id="btn">Click</button>
+    <script>
+      document.getElementById("btn").addEventListener("click", () => {
+        let a = document.getElementsByClassName("box");
+        //    a[0].style.color = "green"
+        for (let i = 0; i < a.length; i++) {
+          // a[i].style.color = "red";
+          if (i % 2 == 0) {
+            a[i].style.color = "red";
+          } else {
+            a[i].style.color = "green";
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

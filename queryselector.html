@@ -1,0 +1,32 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est, recusandae
+      adipisci modi ipsa praesentium soluta fugit iure, fuga reiciendis quasi,
+      nisi ipsam possimus. Quibusdam voluptas quisquam quis neque iusto ipsam.
+    </p>
+    <p id="para2">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est, recusandae
+      adipisci modi ipsa praesentium soluta fugit iure, fuga reiciendis quasi,
+      nisi ipsam possimus. Quibusdam voluptas quisquam quis neque iusto ipsam.
+    </p>
+    <p class="para">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est, recusandae
+      adipisci modi ipsa praesentium soluta fugit iure, fuga reiciendis quasi,
+      nisi ipsam possimus. Quibusdam voluptas quisquam quis neque iusto ipsam.
+    </p>
+    <script>
+      let a = document.querySelectorAll("p");
+      for (let i = 0; i < a.length; i++) {
+        a[i].style.color = "blue";
+      }
+      document.querySelector(".para").style.color = "green";
+      document.querySelector("#para2").style.color = "red";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+      .cart-item {
+        border-radius: 8px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        background: linear-gradient(135deg, #f8f9fa, #ffffff);
+        list-style-type: none;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+
+      .cart-item-img {
+        height: 70px;
+        width: 70px;
+      }
+
+      .cart-item-desc {
+        display: flex;
+        align-items: center;
+      }
+
+      .name {
+        font-family: "Roboto";
+        font-weight: 500;
+        font-size: 20px;
+        margin-right: 50px;
+      }
+
+      .cart-btn {
+        background-color: transparent;
+        border-radius: 5px;
+        height: 30px;
+        width: 60px;
+        border: 2px solid black;
+        font-family: "Roboto";
+        margin-right: 13px;
+        font-size: 20px;
+        color: black;
+        margin-left: 13px;
+      }
+
+      .price-para {
+        color: black;
+        font-family: "Bree Serif";
+        font-weight: bold;
+        font-size: 30px;
+      }
+
+      .count-para {
+        color: black;
+        font-family: "Roboto";
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      .remove-btn {
+        background-color: red;
+        height: 35px;
+        width: 110px;
+        border: none;
+        border-radius: 8px;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <li class="cart-item">
+      <img
+        src="https://m.media-amazon.com/images/I/81I4F9xgijL._AC_UL480_FMwebp_QL65_.jpg"
+        class="cart-item-img"
+      />
+      <div class="cart-item-desc">
+        <p class="name">Mens value order shirt</p>
+        <button class="cart-btn">-</button>
+        <p class="count-para">1</p>
+        <button class="cart-btn">+</button>
+      </div>
+      <p class="price-para">499</p>
+      <button class="remove-btn">Remove</button>
+    </li>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center>
+      <p id="para">0</p>
+      <button id="btn" onclick="onClickIncrement()">Increase</button>
+      <button id="decbtn" onclick="onClickDecrement()">Decrement</button>
+      <button id="resetbtn" onclick="onClickReset()">Reset</button>
+    </center>
+    <script>
+      let para = document.getElementById("para");
+      function onClickIncrement() {
+        let val = para.innerText;
+        para.innerText = parseInt(val) + 1;
+      }
+
+      function onClickDecrement() {
+        let val = para.innerText;
+        if (val > 0) {
+          para.innerText = parseInt(val) - 1;
+        }
+      }
+
+      function onClickReset() {
+        para.innerText = 0;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        color: black;
+        background-color: white;
+        width: 100%;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum ipsam
+      harum nobis id quidem ducimus esse, in, placeat, sunt asperiores
+      perspiciatis! Provident esse odio maxime dolorum aliquid pariatur nisi
+      ipsam!
+    </p>
+    <button id="btn">Toggle</button>
+    <script>
+      let btnEle = document.getElementById("btn");
+      let count = 1;
+      btnEle.addEventListener("click", () => {
+        if (count % 2 !== 0) {
+          document.body.style.color = "white";
+          document.body.style.backgroundColor = "black";
+          count++;
+        } else {
+          document.body.style.color = "black";
+          document.body.style.backgroundColor = "white";
+          count++;
+        }
+      });
+    </script>
+  </body>
+</html>

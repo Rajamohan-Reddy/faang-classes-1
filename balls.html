@@ -1,0 +1,163 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        display: none;
+        background-color: grey;
+        height: 100vh;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .ball {
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        margin: 5px;
+      }
+
+      .ball1 {
+        background-color: blue;
+        animation: bouncingBalls1 3s infinite;
+      }
+      .ball2 {
+        background-color: black;
+        animation: bouncingBalls2 2s infinite;
+      }
+      .ball3 {
+        background-color: green;
+        animation: bouncingBalls3 2s infinite;
+      }
+      .ball4 {
+        background-color: white;
+        animation: bouncingBalls4 2s infinite;
+      }
+      .ball5 {
+        background-color: orange;
+        animation: bouncingBalls5 2s infinite;
+      }
+
+      @keyframes bouncingBalls1 {
+        0% {
+          transform: translateY(0);
+        }
+        10% {
+          transform: translateY(-20px);
+        }
+        25% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(0);
+        }
+        75% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes bouncingBalls2 {
+        0% {
+          transform: translateY(0);
+        }
+        10% {
+          transform: translateY(0);
+        }
+        25% {
+          transform: translateY(-20px);
+        }
+        50% {
+          transform: translateY(0);
+        }
+        75% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes bouncingBalls3 {
+        0% {
+          transform: translateY(0);
+        }
+        10% {
+          transform: translateY(0);
+        }
+        25% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+        75% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes bouncingBalls4 {
+        0% {
+          transform: translateY(0);
+        }
+        10% {
+          transform: translateY(0);
+        }
+        25% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(0);
+        }
+        75% {
+          transform: translateY(-20px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+      @keyframes bouncingBalls5 {
+        0% {
+          transform: translateY(0);
+        }
+        10% {
+          transform: translateY(0);
+        }
+        25% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(0);
+        }
+        75% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(-20px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="ball ball1"></div>
+      <div class="ball ball2"></div>
+      <div class="ball ball3"></div>
+      <div class="ball ball4"></div>
+      <div class="ball ball5"></div>
+    </div>
+  </body>
+</html>

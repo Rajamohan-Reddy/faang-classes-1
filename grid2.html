@@ -1,0 +1,65 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        grid-template-rows: 300px 200px;
+      }
+      .item {
+        background-color: aqua;
+        padding: 20px;
+        margin: 20px;
+        border: 5px solid black;
+      }
+
+      .item1 {
+        grid-column: 1/3;
+      }
+
+      .item6 {
+        background-color: blueviolet;
+        grid-row: 1;
+        border: 5px solid red;
+        grid-column: 1/3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item item1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+      <div class="item item6">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quod
+        ipsa expedita labore natus sequi sapiente illum, in modi cum soluta
+        adipisci eveniet ipsam consequuntur quibusdam optio illo quis ut?
+      </div>
+    </div>
+  </body>
+</html>

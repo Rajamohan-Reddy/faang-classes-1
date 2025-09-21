@@ -1,0 +1,58 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        background-color: grey;
+        height: 100vh;
+        position: relative;
+      }
+
+      .box1,
+      .box2 {
+        position: absolute;
+        height: 200px;
+        width: 200px;
+        background-color: skyblue;
+        border-radius: 50%;
+        top: 50%;
+        left: 50%;
+        animation: bubble2 1s infinite;
+      }
+
+      @keyframes bubble1 {
+        0% {
+          transform: translate(-50%, -50%) scale(0.5);
+          opacity: 1;
+        }
+        100% {
+          transform: translate(-50%, -50%) scale(0);
+          opacity: 0.3;
+        }
+      }
+
+      @keyframes bubble2 {
+        0% {
+          transform: translate(-50%, -50%) scale(0);
+          opacity: 0.3;
+        }
+        100% {
+          transform: translate(-50%, -50%) scale(0.5);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box1"></div>
+      <div class="box2"></div>
+    </div>
+  </body>
+</html>

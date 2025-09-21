@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">add input</button>
+    <div id="body"></div>
+    <script>
+      let btn = document.getElementById("btn");
+      let body = document.getElementById("body");
+      btn.addEventListener("click", function () {
+        let new_item = document.createElement("input");
+        let br = document.createElement("br");
+        new_item.placeholder = "enter your skill";
+        body.appendChild(new_item);
+        body.appendChild(br);
+      });
+    </script>
+  </body>
+</html>

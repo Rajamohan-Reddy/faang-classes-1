@@ -1,0 +1,60 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <div>
+        <input type="text" id="addId" />
+        <button id="id-btn">Add ID</button>
+      </div>
+      <div>
+        <input type="text" id="nameEl" />
+        <button id="name-btn">Add Name</button>
+      </div>
+      <button id="row">Add Row</button>
+      <table border="1" id="table" width="300px">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+        </tr>
+      </table>
+    </div>
+    <script>
+      let idEl = document.getElementById("addId");
+      let nameEl = document.getElementById("nameEl");
+      let idBtn = document.getElementById("id-btn");
+      let nameBtn = document.getElementById("name-btn");
+      let table = document.getElementById("table");
+      let row = document.getElementById("row");
+      let idVal;
+      idBtn.addEventListener("click", () => {
+        idVal = idEl.value;
+        console.log(idVal);
+      });
+
+      let nameVal;
+      nameBtn.addEventListener("click", () => {
+        nameVal = nameEl.value;
+        console.log(nameVal);
+      });
+
+      row.addEventListener("click", () => {
+        let trEl = document.createElement("tr");
+        let tdIdEl = document.createElement("td");
+        tdIdEl.innerText = idVal;
+        trEl.appendChild(tdIdEl);
+
+        let tdNameEl = document.createElement("td");
+        tdNameEl.innerText = nameVal;
+        trEl.appendChild(tdNameEl);
+
+        table.appendChild(trEl);
+        nameEl.value = "";
+        idEl.value = "";
+      });
+    </script>
+  </body>
+</html>

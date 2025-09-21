@@ -1,0 +1,70 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .conatiner {
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      div {
+        font-size: 20px;
+        font-weight: 600;
+        font-family: sans-serif;
+      }
+
+      .btn {
+        height: 35px;
+        width: 100px;
+        border: none;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="conatiner">
+      <div id="shape">Click to view Shape</div>
+      <div>
+        <button id="circle" class="btn">Circle</button>
+        <button id="square" class="btn">Square</button>
+        <button id="rectangle" class="btn">Rectangle</button>
+      </div>
+    </div>
+    <script>
+      let shape = document.getElementById("shape");
+      let circle = document.getElementById("circle");
+      let square = document.getElementById("square");
+      let rectangle = document.getElementById("rectangle");
+
+      circle.addEventListener("click", () => {
+        shape.style.height = "200px";
+        shape.style.width = "200px";
+        shape.style.borderRadius = "50%";
+        shape.style.backgroundColor = "green";
+        shape.innerText = "";
+      });
+
+      square.addEventListener("click", () => {
+        shape.style.height = "200px";
+        shape.style.width = "200px";
+        shape.style.borderRadius = "0";
+        shape.style.backgroundColor = "red";
+        shape.innerText = "";
+      });
+
+      rectangle.addEventListener("click", () => {
+        shape.style.height = "200px";
+        shape.style.width = "300px";
+        shape.style.borderRadius = "0";
+        shape.style.backgroundColor = "blue";
+        shape.innerText = "";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .photo {
+        height: 300px;
+        width: 300px;
+        border-radius: 10px;
+      }
+
+      .change-btn {
+        height: 30px;
+        width: 120px;
+        border: none;
+        border-radius: 5px;
+        background-color: black;
+        color: #ffffff;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <img
+        src="https://images.unsplash.com/photo-1752586609110-9ce679a15b5e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        id="image"
+        class="photo"
+      />
+      <button id="btn" class="change-btn">Change</button>
+    </div>
+    <script>
+      let btnEl = document.getElementById("btn");
+      let imgEl = document.getElementById("image");
+      let count = 0;
+      btnEl.addEventListener("click", () => {
+        if (count % 2 == 0) {
+          imgEl.src =
+            "https://images.unsplash.com/photo-1752774714571-66199d192ac5?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+          count++;
+        } else {
+          imgEl.src =
+            "https://images.unsplash.com/photo-1752586609110-9ce679a15b5e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+          count++;
+        }
+      });
+    </script>
+  </body>
+</html>

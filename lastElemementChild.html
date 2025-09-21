@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul id="item">
+      <li>item 1</li>
+      <li>item 2</li>
+    </ul>
+    <button id="add">add</button>
+    <button id="remove">remove</button>
+    <script>
+      let add = document.getElementById("add");
+      let remove = document.getElementById("remove");
+      let item = document.getElementById("item");
+      add.addEventListener("click", function () {
+        let new_item = document.createElement("li");
+        new_item.innerHTML = "new item";
+        item.appendChild(new_item);
+      });
+      remove.addEventListener("click", function () {
+        if (item.lastElementChild) {
+          item.removeChild(item.lastElementChild);
+        } else {
+          alert("no child elements left");
+        }
+      });
+    </script>
+  </body>
+</html>

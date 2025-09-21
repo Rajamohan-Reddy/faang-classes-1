@@ -1,0 +1,38 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .item {
+        color: #ffffff;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: blue;
+        border-radius: 10px;
+        height: 300px;
+        width: 300px;
+        transition: transform 1s ease;
+      }
+
+      .item:hover {
+        transform: scale(1.5) rotate(900deg) translateX(300px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia
+        dignissimos error eligendi commodi quasi molestiae saepe mollitia, unde
+        voluptatum, ab fuga? Aspernatur autem voluptatibus quas voluptatem in
+        tempore nemo fugiat!
+      </div>
+    </div>
+  </body>
+</html>

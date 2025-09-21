@@ -1,0 +1,53 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th>Item Cost</th>
+        <th>Item Count</th>
+        <th>Total</th>
+      </tr>
+      <tr>
+        <td><p id="itemCost">100</p></td>
+        <td style="display: flex">
+          <button id="decrementBtn">-</button>
+          <p id="itemCount">1</p>
+          <button id="incrementBtn">+</button>
+        </td>
+        <td><p id="totalCost">100</p></td>
+      </tr>
+    </table>
+    <script>
+      let itemCost = document.getElementById("itemCost");
+      let incrementBtn = document.getElementById("incrementBtn");
+      let decrementBtn = document.getElementById("decrementBtn");
+      let itemCount = document.getElementById("itemCount");
+      let totalCost = document.getElementById("totalCost");
+      incrementBtn.addEventListener("click", () => {
+        let count = parseInt(itemCount.innerText);
+        let cost = parseInt(itemCost.innerText);
+        count++;
+        itemCount.innerText = count;
+        totalCost.innerText = count * cost;
+      });
+
+      decrementBtn.addEventListener("click", () => {
+        let count = parseInt(itemCount.innerText);
+        let cost = parseInt(itemCost.innerText);
+        console.log(typeof cost);
+        count--;
+        if (count >= 0) {
+          itemCount.innerText = count;
+          itemCount.innerText = count;
+          totalCost.innerText = count * cost;
+        } else {
+          alert("Item count cannot be negative");
+        }
+      });
+    </script>
+  </body>
+</html>
